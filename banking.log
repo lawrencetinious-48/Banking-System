@@ -1,0 +1,6 @@
+2026-02-04 09:39:44,930 - DEBUG - Debug logging initialized
+2026-02-04 09:39:44,944 - INFO - Info logging initialized
+2026-02-04 09:39:44,944 - WARNING - Warning logging initialized
+2026-02-04 09:39:44,945 - ERROR - Error logging initialized
+2026-02-04 09:40:34,833 - ERROR - Database error: UNIQUE constraint failed: clients.ID_no
+2026-02-04 09:40:34,835 - ERROR - Failed to save client: UNIQUE constraint failed: clients.ID_no
