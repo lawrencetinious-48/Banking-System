@@ -4,3 +4,25 @@
 2026-02-04 09:39:44,945 - ERROR - Error logging initialized
 2026-02-04 09:40:34,833 - ERROR - Database error: UNIQUE constraint failed: clients.ID_no
 2026-02-04 09:40:34,835 - ERROR - Failed to save client: UNIQUE constraint failed: clients.ID_no
+2026-02-06 19:34:32,295 - DEBUG - Debug logging initialized
+2026-02-06 19:34:32,503 - INFO - Info logging initialized
+2026-02-06 19:34:32,503 - WARNING - Warning logging initialized
+2026-02-06 19:34:32,503 - ERROR - Error logging initialized
+2026-02-07 21:49:13,867 - DEBUG - Debug logging initialized
+2026-02-07 21:49:13,883 - INFO - Info logging initialized
+2026-02-07 21:49:13,883 - WARNING - Warning logging initialized
+2026-02-07 21:49:13,884 - ERROR - Error logging initialized
+2026-02-07 21:53:24,780 - ERROR - Database error: UNIQUE constraint failed: clients.ID_no
+2026-02-07 21:53:24,781 - ERROR - Failed to save client: UNIQUE constraint failed: clients.ID_no
+2026-02-09 13:01:02,438 - DEBUG - Debug logging initialized
+2026-02-09 13:01:02,495 - INFO - Info logging initialized
+2026-02-09 13:01:02,495 - WARNING - Warning logging initialized
+2026-02-09 13:01:02,495 - ERROR - Error logging initialized
+2026-02-09 13:24:22,082 - DEBUG - Debug logging initialized
+2026-02-09 13:24:22,083 - INFO - Info logging initialized
+2026-02-09 13:24:22,083 - WARNING - Warning logging initialized
+2026-02-09 13:24:22,083 - ERROR - Error logging initialized
+2026-02-09 13:25:01,949 - DEBUG - Debug logging initialized
+2026-02-09 13:25:01,950 - INFO - Info logging initialized
+2026-02-09 13:25:01,950 - WARNING - Warning logging initialized
+2026-02-09 13:25:01,950 - ERROR - Error logging initialized
